@@ -15,9 +15,9 @@ export const HOME_PATH: Record<Locale, string> = { en: "/", tr: "/tr" };
 const en = {
   meta: {
     // Leads with what people search for ("book swap app"), like the Turkish title.
-    title: "BookSwap - Book swap app for readers near you",
+    title: "Alexandria - Book swap app for readers near you",
     description:
-      "BookSwap is a free book swap app for iPhone and Android. Swap the books you've finished with readers near you and find your next read.",
+      "Alexandria is a free book swap app for iPhone and Android. Swap the books you've finished with readers near you and find your next read.",
   },
   nav: {
     links: {
@@ -28,15 +28,15 @@ const en = {
       faq: "FAQ",
     },
     support: "Support",
-    backToTop: "BookSwap — back to the top",
+    backToTop: "Alexandria — back to the top",
     openMenu: "Open menu",
     closeMenu: "Close menu",
     /** The link to the other language. */
     switchLanguage: { ariaLabel: "Türkçe" },
   },
   stores: {
-    appStore: { top: "Download on the", bottom: "App Store", ariaLabel: "Download BookSwap on the App Store" },
-    googlePlay: { top: "Get it on", bottom: "Google Play", ariaLabel: "Get BookSwap on Google Play" },
+    appStore: { top: "Download on the", bottom: "App Store", ariaLabel: "Download Alexandria on the App Store" },
+    googlePlay: { top: "Get it on", bottom: "Google Play", ariaLabel: "Get Alexandria on Google Play" },
   },
   hero: {
     titleLines: ["Read it.", "Loved it."],
@@ -48,7 +48,7 @@ const en = {
   },
   showcase: {
     eyebrow: "Product Tour",
-    title: "See BookSwap in action",
+    title: "See Alexandria in action",
     subtitle: "From discovering a book to chatting with your swap partner.",
     features: {
       scan: {
@@ -86,7 +86,7 @@ const en = {
     ],
   },
   features: {
-    eyebrow: "Inside BookSwap",
+    eyebrow: "Inside Alexandria",
     title: "A shorter journey between two bookshelves.",
     subtitle: "Add what you’ve finished, find what you want to read next, and arrange the swap in one place.",
     items: [
@@ -97,21 +97,21 @@ const en = {
       { title: "Find a swap", copy: "See how many readers own a book before you send a swap request." },
       {
         title: "Chat inside the app",
-        copy: "Agree on the details and arrange your handoff without ever leaving BookSwap.",
+        copy: "Agree on the details and arrange your handoff without ever leaving Alexandria.",
       },
     ],
   },
   about: {
-    eyebrow: "About BookSwap",
+    eyebrow: "About Alexandria",
     quote:
-      "Books are meant to be read, shared, and discovered again. BookSwap helps every story find its next reader.",
-    body: "BookSwap is a simple way for readers to exchange books they've finished and discover new ones from other readers. Search the catalog, add books to your library, send and receive swap requests, and chat with your swap partner to arrange the exchange.",
+      "Books are meant to be read, shared, and discovered again. Alexandria helps every story find its next reader.",
+    body: "Alexandria is a simple way for readers to exchange books they've finished and discover new ones from other readers. Search the catalog, add books to your library, send and receive swap requests, and chat with your swap partner to arrange the exchange.",
   },
   safety: {
     eyebrow: "Trust & Safety",
     title: "Swapping is easy when it's safe",
     subtitle:
-      "BookSwap connects readers who want to exchange books they've finished with books they want to read next.",
+      "Alexandria connects readers who want to exchange books they've finished with books they want to read next.",
     tips: [
       {
         title: "Chat before you meet",
@@ -131,14 +131,14 @@ const en = {
     eyebrow: "Questions, Answered",
     title: "Before you ask",
     items: [
-      { q: "Is BookSwap free?", a: "Yes. Browsing books, listing your own, and swapping with other readers is free." },
+      { q: "Is Alexandria free?", a: "Yes. Browsing books, listing your own, and swapping with other readers is free." },
       {
         q: "How do I get access?",
-        a: "Download BookSwap for free from the App Store or Google Play, sign in with your phone number, and start swapping right away.",
+        a: "Download Alexandria for free from the App Store or Google Play, sign in with your phone number, Google or Apple account, and start swapping right away.",
       },
       {
         q: "Which platforms does it run on?",
-        a: "BookSwap runs on iPhone and Android phones.",
+        a: "Alexandria runs on iPhone and Android phones.",
       },
       {
         q: "How does a swap actually happen?",
@@ -146,11 +146,11 @@ const en = {
       },
       {
         q: "Can I exchange books with readers in other countries?",
-        a: "Yes. BookSwap isn't limited to your city: you can discover books, send swap offers and chat with readers in other countries too. Shipping, costs and delivery are arranged directly between you and the other reader through chat, so it's a good idea to agree on these details before confirming a swap.",
+        a: "Yes. Alexandria isn't limited to your city: you can discover books, send swap offers and chat with readers in other countries too. Shipping, costs and delivery are arranged directly between you and the other reader through chat, so it's a good idea to agree on these details before confirming a swap.",
       },
       {
-        q: "Can I donate or gift books on BookSwap?",
-        a: "BookSwap is built around book exchanges, so there's no dedicated gifting or donation feature yet. We're always listening to our community, so feel free to share your ideas with us!",
+        q: "Can I donate or gift books on Alexandria?",
+        a: "Alexandria is built around book exchanges, so there's no dedicated gifting or donation feature yet. We're always listening to our community, so feel free to share your ideas with us!",
       },
     ],
     privacy: {
@@ -164,7 +164,7 @@ const en = {
   download: {
     eyebrow: "Out now",
     title: "Keep stories moving",
-    body: "BookSwap is now available on the App Store and Google Play. Download it, add the books you've finished, and start swapping with readers near you.",
+    body: "Alexandria is now available on the App Store and Google Play. Download it, add the books you've finished, and start swapping with readers near you.",
     platforms: "Free · iPhone · Android",
   },
   footer: {
@@ -174,6 +174,7 @@ const en = {
     safety: "Trust & Safety",
     privacy: "Privacy Policy",
     deleteAccount: "Delete Account",
+    terms: "Terms of Service",
     engineering: "Engineering",
     city: "Istanbul",
   },
@@ -183,9 +184,9 @@ export type Dictionary = typeof en;
 
 const tr: Dictionary = {
   meta: {
-    title: "BookSwap - Okurlarla ücretsiz kitap takas uygulaması",
+    title: "Alexandria - Okurlarla ücretsiz kitap takas uygulaması",
     description:
-      "BookSwap ile okuduğun kitapları yakınındaki okurlarla takas et, yeni kitaplar keşfet. iPhone ve Android için ücretsiz kitap takas uygulaması.",
+      "Alexandria ile okuduğun kitapları yakınındaki okurlarla takas et, yeni kitaplar keşfet. iPhone ve Android için ücretsiz kitap takas uygulaması.",
   },
   nav: {
     links: {
@@ -196,14 +197,14 @@ const tr: Dictionary = {
       faq: "SSS",
     },
     support: "Destek",
-    backToTop: "BookSwap — sayfanın başına dön",
+    backToTop: "Alexandria — sayfanın başına dön",
     openMenu: "Menüyü aç",
     closeMenu: "Menüyü kapat",
     switchLanguage: { ariaLabel: "English" },
   },
   stores: {
-    appStore: { top: "Hemen indir", bottom: "App Store", ariaLabel: "BookSwap'ı App Store'dan indir" },
-    googlePlay: { top: "Hemen indir", bottom: "Google Play", ariaLabel: "BookSwap'ı Google Play'den indir" },
+    appStore: { top: "Hemen indir", bottom: "App Store", ariaLabel: "Alexandria'yı App Store'dan indir" },
+    googlePlay: { top: "Hemen indir", bottom: "Google Play", ariaLabel: "Alexandria'yı Google Play'den indir" },
   },
   hero: {
     titleLines: ["Okudun.", "Sevdin."],
@@ -215,7 +216,7 @@ const tr: Dictionary = {
   },
   showcase: {
     eyebrow: "Uygulama turu",
-    title: "BookSwap'ı yakından tanı",
+    title: "Alexandria'yı yakından tanı",
     subtitle: "Bir kitabı keşfetmekten takas ortağınla sohbet etmeye kadar.",
     features: {
       scan: {
@@ -253,7 +254,7 @@ const tr: Dictionary = {
     ],
   },
   features: {
-    eyebrow: "BookSwap'ın içinden",
+    eyebrow: "Alexandria'nın içinden",
     title: "İki kitaplık arasındaki yolu kısaltır.",
     subtitle: "Bitirdiğin kitabı ekle, sıradaki okumanı bul ve takası tek yerden ayarla.",
     items: [
@@ -264,21 +265,21 @@ const tr: Dictionary = {
       { title: "Takas bul", copy: "Takas teklifi göndermeden önce bir kitaba kaç okurun sahip olduğunu gör." },
       {
         title: "Uygulama içinde sohbet",
-        copy: "Ayrıntılarda anlaş ve buluşmayı BookSwap'tan çıkmadan ayarla.",
+        copy: "Ayrıntılarda anlaş ve buluşmayı Alexandria'dan çıkmadan ayarla.",
       },
     ],
   },
   about: {
-    eyebrow: "BookSwap hakkında",
+    eyebrow: "Alexandria hakkında",
     quote:
-      "Kitaplar okunmak, paylaşılmak ve yeniden keşfedilmek için var. BookSwap her hikâyenin bir sonraki okurunu bulmasına yardım eder.",
-    body: "BookSwap, okurların bitirdikleri kitapları takas etmesinin ve başka okurlardan yeni kitaplar keşfetmesinin kolay yolu. Katalogda ara, kitaplığına kitap ekle, takas teklifi gönder ve al, takası ayarlamak için takas ortağınla sohbet et.",
+      "Kitaplar okunmak, paylaşılmak ve yeniden keşfedilmek için var. Alexandria her hikâyenin bir sonraki okurunu bulmasına yardım eder.",
+    body: "Alexandria, okurların bitirdikleri kitapları takas etmesinin ve başka okurlardan yeni kitaplar keşfetmesinin kolay yolu. Katalogda ara, kitaplığına kitap ekle, takas teklifi gönder ve al, takası ayarlamak için takas ortağınla sohbet et.",
   },
   safety: {
     eyebrow: "Güven ve güvenlik",
     title: "Güvenli olunca takas kolay",
     subtitle:
-      "BookSwap, bitirdiği kitapları okumak istediği kitaplarla takas etmek isteyen okurları buluşturur.",
+      "Alexandria, bitirdiği kitapları okumak istediği kitaplarla takas etmek isteyen okurları buluşturur.",
     tips: [
       {
         title: "Buluşmadan önce sohbet et",
@@ -299,16 +300,16 @@ const tr: Dictionary = {
     title: "Sormadan önce",
     items: [
       {
-        q: "BookSwap ücretsiz mi?",
+        q: "Alexandria ücretsiz mi?",
         a: "Evet. Kitaplara göz atmak, kendi kitaplarını eklemek ve diğer okurlarla takas etmek ücretsiz.",
       },
       {
         q: "Nasıl başlarım?",
-        a: "BookSwap'ı App Store'dan ya da Google Play'den ücretsiz indir, telefon numaranla giriş yap ve hemen takasa başla.",
+        a: "Alexandria'yı App Store'dan ya da Google Play'den ücretsiz indir, telefon numaranla ya da Google veya Apple hesabınla giriş yap ve hemen takasa başla.",
       },
       {
         q: "Hangi cihazlarda çalışıyor?",
-        a: "BookSwap iPhone ve Android telefonlarda çalışıyor.",
+        a: "Alexandria iPhone ve Android telefonlarda çalışıyor.",
       },
       {
         q: "Takas nasıl gerçekleşiyor?",
@@ -316,11 +317,11 @@ const tr: Dictionary = {
       },
       {
         q: "Başka ülkelerdeki okurlarla kitap takas edebilir miyim?",
-        a: "Evet. BookSwap yalnızca bulunduğun şehirle sınırlı değil: başka ülkelerdeki okurların kitaplarını keşfedebilir, onlara takas teklifi gönderebilir ve sohbet edebilirsin. Kargo, masraflar ve teslimat doğrudan sen ve diğer okur arasında sohbet üzerinden ayarlanır; bu yüzden takası onaylamadan önce bu detaylarda anlaşmanı öneririz.",
+        a: "Evet. Alexandria yalnızca bulunduğun şehirle sınırlı değil: başka ülkelerdeki okurların kitaplarını keşfedebilir, onlara takas teklifi gönderebilir ve sohbet edebilirsin. Kargo, masraflar ve teslimat doğrudan sen ve diğer okur arasında sohbet üzerinden ayarlanır; bu yüzden takası onaylamadan önce bu detaylarda anlaşmanı öneririz.",
       },
       {
-        q: "BookSwap'ta kitap bağışlayabilir ya da hediye edebilir miyim?",
-        a: "BookSwap kitap takası üzerine kurulu; bu yüzden şu an hediye ya da bağış için ayrı bir özellik yok. Topluluğumuzu her zaman dinliyoruz, fikirlerini bizimle paylaşmaktan çekinme!",
+        q: "Alexandria'da kitap bağışlayabilir ya da hediye edebilir miyim?",
+        a: "Alexandria kitap takası üzerine kurulu; bu yüzden şu an hediye ya da bağış için ayrı bir özellik yok. Topluluğumuzu her zaman dinliyoruz, fikirlerini bizimle paylaşmaktan çekinme!",
       },
     ],
     privacy: {
@@ -334,7 +335,7 @@ const tr: Dictionary = {
   download: {
     eyebrow: "Şimdi yayında",
     title: "Hikâyeler yolculuğuna devam etsin",
-    body: "BookSwap artık App Store'da ve Google Play'de. İndir, bitirdiğin kitapları ekle ve yakınındaki okurlarla takasa başla.",
+    body: "Alexandria artık App Store'da ve Google Play'de. İndir, bitirdiğin kitapları ekle ve yakınındaki okurlarla takasa başla.",
     platforms: "Ücretsiz · iPhone · Android",
   },
   footer: {
@@ -344,6 +345,7 @@ const tr: Dictionary = {
     safety: "Güven ve güvenlik",
     privacy: "Gizlilik Politikası",
     deleteAccount: "Hesap silme",
+    terms: "Kullanım Koşulları",
     engineering: "Mühendislik",
     city: "İstanbul",
   },

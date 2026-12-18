@@ -28,13 +28,13 @@ const ibmPlexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
-const title = "BookSwap — Discover, exchange, and keep stories moving";
+const title = "Alexandria — Discover, exchange, and keep stories moving";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: title,
-    template: "%s · BookSwap",
+    template: "%s · Alexandria",
   },
   description: siteConfig.description,
   keywords: [
@@ -79,7 +79,7 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: siteConfig.name,
-    alternateName: ["BookSwap App", "bookswapapp.com"],
+    alternateName: ["BookSwap", "bookswapapp.com"],
     url: `${siteConfig.url}/`,
   },
 ];

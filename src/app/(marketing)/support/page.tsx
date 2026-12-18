@@ -4,7 +4,7 @@ import { Footer, Navbar, Support } from "@/components/marketing";
 export const metadata: Metadata = {
   title: "Support",
   description:
-    "Get help with BookSwap. Contact our support team by email with questions, problems, or account requests.",
+    "Get help with Alexandria. Contact our support team by email with questions, problems, or account requests.",
   alternates: {
     canonical: "/support",
   },

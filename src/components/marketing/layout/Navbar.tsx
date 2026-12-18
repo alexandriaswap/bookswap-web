@@ -97,7 +97,7 @@ export default function Navbar() {
             className="flex shrink-0 items-center gap-2"
           >
             <Image
-              src="/bookswap-icon.png"
+              src="/alexandria-mark.png"
               alt=""
               aria-hidden="true"
               width={34}
@@ -107,11 +107,12 @@ export default function Navbar() {
             />
 
             <Image
-              src="/bookswap-wordmark.png"
-              alt="BookSwap"
-              width={1015}
-              height={223}
+              src="/alexandria-wordmark.svg"
+              alt="Alexandria"
+              width={699}
+              height={120}
               priority
+              unoptimized
               // Narrow phones (< 380px): the icon alone, so the language switch
               // and the menu button still fit on one row.
               className="h-[19px] sm:h-[21px] w-auto object-contain max-[379px]:hidden"

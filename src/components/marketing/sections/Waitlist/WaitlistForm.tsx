@@ -13,9 +13,9 @@ export default function WaitlistForm() {
 
     if (!email) return;
 
-    const subject = encodeURIComponent("BookSwap waitlist signup");
+    const subject = encodeURIComponent("Alexandria waitlist signup");
     const body = encodeURIComponent(
-      `Hi BookSwap team,\n\nI'd like to join the waitlist.\n\nEmail: ${email}\n`
+      `Hi Alexandria team,\n\nI'd like to join the waitlist.\n\nEmail: ${email}\n`
     );
 
     const gmailUrl =

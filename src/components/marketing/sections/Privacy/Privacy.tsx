@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { fadeUp, staggerContainer, viewport } from "@/lib/motion";
 import { siteConfig } from "@/lib/site";
 
-const effectiveDate = "October 13, 2026";
+const effectiveDate = "December 19, 2026";
 
 type Block =
   | { type: "text"; text: string }
@@ -23,12 +23,15 @@ const sections: Section[] = [
       { type: "subtitle", text: "Account Information" },
       {
         type: "text",
-        text: "When you create and use a BookSwap account, we may collect:",
+        text: "When you create and use a Alexandria account, we may collect:",
       },
       {
         type: "list",
         items: [
-          "Phone number",
+          "Phone number, if you sign in with your phone number",
+          "If you sign in with Google or Apple: the account identifier Google or Apple gives us, and the name on that account (used to pre-fill your display name)",
+          "If you sign in with Google or Apple, the email address of that account (if you use Apple's Hide My Email, a relay address). We use it to identify your account, for support and for deletion requests, and we do not send marketing emails without your separate consent.",
+          "How you signed in (phone number, Google or Apple)",
           "Display name or username",
           "Profile photo",
           "Account identifier",
@@ -50,7 +53,7 @@ const sections: Section[] = [
       { type: "subtitle", text: "Library & Book Information" },
       {
         type: "text",
-        text: "To provide BookSwap's core functionality, we collect information related to books you manage within the app, including:",
+        text: "To provide Alexandria's core functionality, we collect information related to books you manage within the app, including:",
       },
       {
         type: "list",
@@ -76,7 +79,7 @@ const sections: Section[] = [
       { type: "subtitle", text: "Messaging" },
       {
         type: "text",
-        text: "BookSwap provides in-app messaging between users. Messages, message timestamps, and related metadata are stored solely to provide messaging functionality.",
+        text: "Alexandria provides in-app messaging between users. Messages, message timestamps, and related metadata are stored to provide messaging functionality. If a conversation is reported, the Alexandria team may review it to handle the report, as described in Section 3.",
       },
       { type: "subtitle", text: "Location Information" },
       {
@@ -112,6 +115,32 @@ const sections: Section[] = [
           "Crash logs and diagnostic data, which may be linked to your account to help us troubleshoot issues",
         ],
       },
+      { type: "subtitle", text: "App Activity" },
+      {
+        type: "text",
+        text: "To understand how the Services are used and to improve them, we record certain actions you take in the app, linked to your account:",
+      },
+      {
+        type: "list",
+        items: [
+          "Opening the app, the screens you view, and opening a notification",
+          "The steps of signing in and setting up your profile",
+          "Book searches and barcode scans, including the search text or ISBN and whether a result was found",
+          "Books you view, and books you add to or remove from your library or wishlist",
+          "Reaching a usage limit",
+          "Sending a message (only that a message was sent, never its content)",
+          "Viewing another user's profile",
+        ],
+      },
+      {
+        type: "text",
+        text: "Each record includes its time, your platform and app version, and a random identifier the app creates on your device. This identifier is not your device's hardware or advertising identifier; it lets us connect the steps before and after you create an account. Before you sign in, only app opens and sign-in attempts are recorded. We also store dates such as when you last opened the app, when a book was added to your library or wishlist, and when a swap reached each stage.",
+      },
+      { type: "subtitle", text: "Help & Feedback" },
+      {
+        type: "text",
+        text: "If you contact us through Help & Feedback in the app, we store your message with your account. You can also leave an email address so we can reply; we use it only to answer your message.",
+      },
     ],
   },
   {
@@ -120,22 +149,22 @@ const sections: Section[] = [
       { type: "subtitle", text: "Camera" },
       {
         type: "text",
-        text: "BookSwap requests camera access to let you scan book barcodes and take a profile photo. We do not access your camera for unrelated purposes.",
+        text: "Alexandria requests camera access to let you scan book barcodes and take a profile photo. We do not access your camera for unrelated purposes.",
       },
       { type: "subtitle", text: "Photo Library" },
       {
         type: "text",
-        text: "BookSwap requests access to your photo library so you can choose an existing photo as your profile picture. We only access the photos you select, and we do not scan or upload your photo library.",
+        text: "Alexandria requests access to your photo library so you can choose an existing photo as your profile picture. We only access the photos you select, and we do not scan or upload your photo library.",
       },
       { type: "subtitle", text: "Location" },
       {
         type: "text",
-        text: "BookSwap asks for your approximate location only, and only when you choose \"Use current location\" to set your swap location. The location is read once, while you use the app; BookSwap does not track your location or access it in the background. To find your district, your device's built-in address service (provided by Apple on iOS and Google on Android) is given the rounded location, not your exact position. You can use BookSwap without granting this permission by choosing your city and district from a list instead, or by not setting a location at all.",
+        text: "Alexandria asks for your approximate location only, and only when you choose \"Use current location\" to set your swap location. The location is read once, while you use the app; Alexandria does not track your location or access it in the background. To find your district, your device's built-in address service (provided by Apple on iOS and Google on Android) is given the rounded location, not your exact position. You can use Alexandria without granting this permission by choosing your city and district from a list instead, or by not setting a location at all.",
       },
       { type: "subtitle", text: "Notifications" },
       {
         type: "text",
-        text: "With your permission, BookSwap may send push notifications regarding:",
+        text: "With your permission, Alexandria may send push notifications regarding:",
       },
       {
         type: "list",
@@ -161,7 +190,7 @@ const sections: Section[] = [
         items: [
           "Create and manage your account",
           "Authenticate your identity",
-          "Provide the BookSwap service",
+          "Provide the Alexandria service",
           "Display your public profile",
           "Enable users to exchange books",
           "Show books and swap partners near you, and the approximate distance to them",
@@ -169,10 +198,23 @@ const sections: Section[] = [
           "Process swap offers",
           "Deliver real-time chat",
           "Send important notifications",
+          "Answer your questions and feedback",
+          "Understand how the Services are used, find books people look for but can't find, and improve features",
           "Detect fraud, abuse, and security incidents",
+          "Review reports and enforce our Terms of Service and community guidelines",
           "Improve the performance, reliability, and security of our Services",
           "Comply with legal obligations",
         ],
+      },
+      { type: "subtitle", text: "Reports and Moderation" },
+      {
+        type: "text",
+        text: "When a user reports another user, the Alexandria team reviews the report. To do so we may look at the reported conversation and at the reported user's profile and book listings. We review conversations only when they are reported, and access is limited to the people handling the report. If we find a violation, we may remove content or disable the account.",
+      },
+      { type: "subtitle", text: "App Activity" },
+      {
+        type: "text",
+        text: "App activity is stored on our own servers and used only by the Alexandria team to improve the Services. It is not used for advertising, not combined with data from other companies, and not shared with or sold to anyone.",
       },
       { type: "text", text: "We do not sell your personal information." },
     ],
@@ -182,7 +224,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "Your information is stored on secure cloud infrastructure operated by BookSwap and by the service providers listed in the following section. This includes your account and library data, your messages, and any images you upload.",
+        text: "Your information is stored on secure cloud infrastructure operated by Alexandria and by the service providers listed in the following section. This includes your account and library data, your messages, and any images you upload.",
       },
       {
         type: "text",
@@ -195,12 +237,14 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "BookSwap works with trusted service providers that help us operate our Services. These providers may process information on our behalf. Current providers include:",
+        text: "Alexandria works with trusted service providers that help us operate our Services. These providers may process information on our behalf. Current providers include:",
       },
       {
         type: "list",
         items: [
-          "Google Firebase Authentication - phone number sign-in",
+          "Google Firebase Authentication - sign-in with your phone number, Google or Apple account",
+          "Google Sign-In - signing in with your Google account",
+          "Sign in with Apple - signing in with your Apple Account",
           "Google Firebase Firestore - real-time messaging",
           "Google Firebase Crashlytics - crash and diagnostic reporting, which may be linked to your account identifier",
           "Google reCAPTCHA Enterprise - protecting sign-in from automated abuse",
@@ -224,13 +268,13 @@ const sections: Section[] = [
         items: [
           "when required to provide the Services;",
           "when required by law;",
-          "to protect the rights, safety, or security of BookSwap and its users;",
+          "to protect the rights, safety, or security of Alexandria and its users;",
           "during a merger, acquisition, or transfer of business assets.",
         ],
       },
       {
         type: "text",
-        text: "If you set a swap location, other BookSwap users can see its district and city, and an approximate distance between you in whole kilometres - for example on your profile, next to books you own, and on swap offers. They never see your coordinates.",
+        text: "If you set a swap location, other Alexandria users can see its district and city, and an approximate distance between you in whole kilometres - for example on your profile, next to books you own, and on swap offers. They never see your coordinates.",
       },
       {
         type: "text",
@@ -253,6 +297,22 @@ const sections: Section[] = [
         type: "text",
         text: "Your swap location is deleted as soon as you remove it in the app or delete your account.",
       },
+      {
+        type: "text",
+        text: "Reports, and the conversations they concern, may be kept for as long as needed to handle the report and to protect our users, including after an account is deleted.",
+      },
+      {
+        type: "text",
+        text: "To keep usage limits from being reset by deleting and re-creating an account, when your account is deleted we keep a one-way, keyed fingerprint of your phone number (or of your Google or Apple account identifier), together with counts of your recent actions, for at most 31 days. The fingerprint cannot be turned back into your phone number or account identifier.",
+      },
+      {
+        type: "text",
+        text: "App activity is kept for up to 14 months, and records of screens viewed for up to 90 days; older records are deleted automatically. When your account is deleted, your app activity is anonymized: it is no longer linked to you or your device identifier and is only counted in totals.",
+      },
+      {
+        type: "text",
+        text: "When your account is deleted, the reply email you left with feedback is deleted. The message itself may be kept so we can still act on it.",
+      },
     ],
   },
   {
@@ -273,7 +333,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "BookSwap is intended for users aged 13 and older, and is not directed to children under 13. By creating an account, you confirm that you are at least 13 years old. Where local law requires a higher minimum age or parental consent for users under a specified age, you must meet that requirement to use the Services.",
+        text: "Alexandria is intended for users aged 13 and older, and is not directed to children under 13. By creating an account, you confirm that you are at least 13 years old. Where local law requires a higher minimum age or parental consent for users under a specified age, you must meet that requirement to use the Services.",
       },
       {
         type: "text",
@@ -306,11 +366,15 @@ const sections: Section[] = [
       { type: "subtitle", text: "Deleting Your Account" },
       {
         type: "text",
-        text: "You can delete your BookSwap account at any time directly in the app, without contacting us. Open the Profile tab, then select Delete Account and confirm. If you no longer have the app, you can request deletion at https://www.bookswapapp.com/delete-account.",
+        text: "You can delete your Alexandria account at any time directly in the app, without contacting us. Open the Profile tab, then select Delete Account and confirm. If you no longer have the app, you can request deletion at https://www.bookswapapp.com/delete-account.",
       },
       {
         type: "text",
-        text: "Deleting your account removes your profile photo, phone number, swap location and other profile details, clears your library and wishlist, cancels any pending swap offers, and removes your personal information from everything other users can see, as described in Section 7. Messages you sent remain in the other participant's conversation, shown as coming from a deleted user with no name or photo. This action cannot be undone.",
+        text: "Deleting your account removes your profile photo, phone number or Google/Apple account identifier and email, swap location and other profile details, clears your library and wishlist, cancels any pending swap offers, anonymizes your app activity, and removes your personal information from everything other users can see, as described in Section 7. Messages you sent remain in the other participant's conversation, shown as coming from a deleted user with no name or photo. This action cannot be undone.",
+      },
+      {
+        type: "text",
+        text: "If you signed in with Apple, you are asked to confirm with Apple once more, and Alexandria's access to your Apple Account is revoked.",
       },
       {
         type: "text",
@@ -336,7 +400,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "BookSwap may introduce additional services such as analytics or other operational tools to improve the application.",
+        text: "Alexandria may introduce additional services or operational tools to improve the application.",
       },
       {
         type: "text",
@@ -397,10 +461,10 @@ export default function Privacy() {
         className="mt-8 text-sm sm:text-base"
         style={{ color: "var(--ink-soft)" }}
       >
-        Welcome to BookSwap (&quot;BookSwap,&quot; &quot;we,&quot;
+        Welcome to Alexandria (&quot;Alexandria,&quot; &quot;we,&quot;
         &quot;our,&quot; or &quot;us&quot;). Your privacy is important to us.
         This Privacy Policy explains how we collect, use, store, disclose, and
-        protect your information when you use the BookSwap mobile application,
+        protect your information when you use the Alexandria mobile application,
         our website, and related services (collectively, the
         &quot;Services&quot;).
       </motion.p>
@@ -410,7 +474,7 @@ export default function Privacy() {
         className="mt-3 text-sm sm:text-base"
         style={{ color: "var(--ink-soft)" }}
       >
-        By creating an account or using BookSwap, you acknowledge that you have
+        By creating an account or using Alexandria, you acknowledge that you have
         read and understood this Privacy Policy.
       </motion.p>
 
