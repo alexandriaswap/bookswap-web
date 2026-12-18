@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { fadeUp, staggerContainer, viewport } from "@/lib/motion";
 import { siteConfig } from "@/lib/site";
 
-const effectiveDate = "December 18, 2026";
+const effectiveDate = "December 19, 2026";
 
 type Block =
   | { type: "text"; text: string }
