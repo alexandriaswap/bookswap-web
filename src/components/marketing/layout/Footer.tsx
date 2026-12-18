@@ -25,7 +25,7 @@ export default function Footer() {
           className="font-display text-2xl font-medium"
           style={{ color: "white" }}
         >
-          BookSwap
+          Alexandria
         </span>
 
         <p className="text-sm max-w-xs">
@@ -82,7 +82,7 @@ export default function Footer() {
 
       <div className="flex flex-col sm:flex-row items-center gap-2 text-xs">
         <span>
-          © {new Date().getFullYear()} BookSwap
+          © {new Date().getFullYear()} Alexandria
         </span>
 
         <span className="hidden sm:inline">·</span>

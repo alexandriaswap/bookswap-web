@@ -24,7 +24,7 @@ const sections: Section[] = [
       { type: "subtitle", text: "Account Information" },
       {
         type: "text",
-        text: "When you create and use a BookSwap account, we may collect:",
+        text: "When you create and use a Alexandria account, we may collect:",
       },
       {
         type: "list",
@@ -54,7 +54,7 @@ const sections: Section[] = [
       { type: "subtitle", text: "Library & Book Information" },
       {
         type: "text",
-        text: "To provide BookSwap's core functionality, we collect information related to books you manage within the app, including:",
+        text: "To provide Alexandria's core functionality, we collect information related to books you manage within the app, including:",
       },
       {
         type: "list",
@@ -80,7 +80,7 @@ const sections: Section[] = [
       { type: "subtitle", text: "Messaging" },
       {
         type: "text",
-        text: "BookSwap provides in-app messaging between users. Messages, message timestamps, and related metadata are stored to provide messaging functionality. If a conversation is reported, the BookSwap team may review it to handle the report, as described in Section 3.",
+        text: "Alexandria provides in-app messaging between users. Messages, message timestamps, and related metadata are stored to provide messaging functionality. If a conversation is reported, the Alexandria team may review it to handle the report, as described in Section 3.",
       },
       { type: "subtitle", text: "Location Information" },
       {
@@ -150,22 +150,22 @@ const sections: Section[] = [
       { type: "subtitle", text: "Camera" },
       {
         type: "text",
-        text: "BookSwap requests camera access to let you scan book barcodes and take a profile photo. We do not access your camera for unrelated purposes.",
+        text: "Alexandria requests camera access to let you scan book barcodes and take a profile photo. We do not access your camera for unrelated purposes.",
       },
       { type: "subtitle", text: "Photo Library" },
       {
         type: "text",
-        text: "BookSwap requests access to your photo library so you can choose an existing photo as your profile picture. We only access the photos you select, and we do not scan or upload your photo library.",
+        text: "Alexandria requests access to your photo library so you can choose an existing photo as your profile picture. We only access the photos you select, and we do not scan or upload your photo library.",
       },
       { type: "subtitle", text: "Location" },
       {
         type: "text",
-        text: "BookSwap asks for your approximate location only, and only when you choose \"Use current location\" to set your swap location. The location is read once, while you use the app; BookSwap does not track your location or access it in the background. To find your district, your device's built-in address service (provided by Apple on iOS and Google on Android) is given the rounded location, not your exact position. You can use BookSwap without granting this permission by choosing your city and district from a list instead, or by not setting a location at all.",
+        text: "Alexandria asks for your approximate location only, and only when you choose \"Use current location\" to set your swap location. The location is read once, while you use the app; Alexandria does not track your location or access it in the background. To find your district, your device's built-in address service (provided by Apple on iOS and Google on Android) is given the rounded location, not your exact position. You can use Alexandria without granting this permission by choosing your city and district from a list instead, or by not setting a location at all.",
       },
       { type: "subtitle", text: "Notifications" },
       {
         type: "text",
-        text: "With your permission, BookSwap may send push notifications regarding:",
+        text: "With your permission, Alexandria may send push notifications regarding:",
       },
       {
         type: "list",
@@ -191,7 +191,7 @@ const sections: Section[] = [
         items: [
           "Create and manage your account",
           "Authenticate your identity",
-          "Provide the BookSwap service",
+          "Provide the Alexandria service",
           "Display your public profile",
           "Enable users to exchange books",
           "Show books and swap partners near you, and the approximate distance to them",
@@ -210,7 +210,7 @@ const sections: Section[] = [
       { type: "subtitle", text: "Reports and Moderation" },
       {
         type: "text",
-        text: "When a user reports another user, the BookSwap team reviews the report. To do so we may look at the reported conversation and at the reported user's profile and book listings. We review conversations only when they are reported, and access is limited to the people handling the report. If we find a violation, we may remove content or disable the account.",
+        text: "When a user reports another user, the Alexandria team reviews the report. To do so we may look at the reported conversation and at the reported user's profile and book listings. We review conversations only when they are reported, and access is limited to the people handling the report. If we find a violation, we may remove content or disable the account.",
       },
       { type: "subtitle", text: "App Activity" },
       {
@@ -225,7 +225,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "Your information is stored on secure cloud infrastructure operated by BookSwap and by the service providers listed in the following section. This includes your account and library data, your messages, and any images you upload.",
+        text: "Your information is stored on secure cloud infrastructure operated by Alexandria and by the service providers listed in the following section. This includes your account and library data, your messages, and any images you upload.",
       },
       {
         type: "text",
@@ -238,7 +238,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "BookSwap works with trusted service providers that help us operate our Services. These providers may process information on our behalf. Current providers include:",
+        text: "Alexandria works with trusted service providers that help us operate our Services. These providers may process information on our behalf. Current providers include:",
       },
       {
         type: "list",
@@ -269,13 +269,13 @@ const sections: Section[] = [
         items: [
           "when required to provide the Services;",
           "when required by law;",
-          "to protect the rights, safety, or security of BookSwap and its users;",
+          "to protect the rights, safety, or security of Alexandria and its users;",
           "during a merger, acquisition, or transfer of business assets.",
         ],
       },
       {
         type: "text",
-        text: "If you set a swap location, other BookSwap users can see its district and city, and an approximate distance between you in whole kilometres - for example on your profile, next to books you own, and on swap offers. They never see your coordinates.",
+        text: "If you set a swap location, other Alexandria users can see its district and city, and an approximate distance between you in whole kilometres - for example on your profile, next to books you own, and on swap offers. They never see your coordinates.",
       },
       {
         type: "text",
@@ -334,7 +334,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "BookSwap is intended for users aged 13 and older, and is not directed to children under 13. By creating an account, you confirm that you are at least 13 years old. Where local law requires a higher minimum age or parental consent for users under a specified age, you must meet that requirement to use the Services.",
+        text: "Alexandria is intended for users aged 13 and older, and is not directed to children under 13. By creating an account, you confirm that you are at least 13 years old. Where local law requires a higher minimum age or parental consent for users under a specified age, you must meet that requirement to use the Services.",
       },
       {
         type: "text",
@@ -367,7 +367,7 @@ const sections: Section[] = [
       { type: "subtitle", text: "Deleting Your Account" },
       {
         type: "text",
-        text: "You can delete your BookSwap account at any time directly in the app, without contacting us. Open the Profile tab, then select Delete Account and confirm. If you no longer have the app, you can request deletion at https://www.bookswapapp.com/delete-account.",
+        text: "You can delete your Alexandria account at any time directly in the app, without contacting us. Open the Profile tab, then select Delete Account and confirm. If you no longer have the app, you can request deletion at https://www.bookswapapp.com/delete-account.",
       },
       {
         type: "text",
@@ -375,7 +375,7 @@ const sections: Section[] = [
       },
       {
         type: "text",
-        text: "If you signed in with Apple, you are asked to confirm with Apple once more, and BookSwap's access to your Apple Account is revoked.",
+        text: "If you signed in with Apple, you are asked to confirm with Apple once more, and Alexandria's access to your Apple Account is revoked.",
       },
       {
         type: "text",
@@ -401,7 +401,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "BookSwap may introduce additional services or operational tools to improve the application.",
+        text: "Alexandria may introduce additional services or operational tools to improve the application.",
       },
       {
         type: "text",
@@ -462,10 +462,10 @@ export default function Privacy() {
         className="mt-8 text-sm sm:text-base"
         style={{ color: "var(--ink-soft)" }}
       >
-        Welcome to BookSwap (&quot;BookSwap,&quot; &quot;we,&quot;
+        Welcome to Alexandria (&quot;Alexandria,&quot; &quot;we,&quot;
         &quot;our,&quot; or &quot;us&quot;). Your privacy is important to us.
         This Privacy Policy explains how we collect, use, store, disclose, and
-        protect your information when you use the BookSwap mobile application,
+        protect your information when you use the Alexandria mobile application,
         our website, and related services (collectively, the
         &quot;Services&quot;).
       </motion.p>
@@ -475,7 +475,7 @@ export default function Privacy() {
         className="mt-3 text-sm sm:text-base"
         style={{ color: "var(--ink-soft)" }}
       >
-        By creating an account or using BookSwap, you acknowledge that you have
+        By creating an account or using Alexandria, you acknowledge that you have
         read and understood this Privacy Policy.
       </motion.p>
 

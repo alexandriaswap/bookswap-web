@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site";
 
 const mailtoHref =
   `mailto:${siteConfig.supportEmail}` +
-  `?subject=${encodeURIComponent("BookSwap Support Request")}`;
+  `?subject=${encodeURIComponent("Alexandria Support Request")}`;
 
 export default function Support() {
   return (
@@ -40,7 +40,7 @@ export default function Support() {
         className="mt-6 text-sm sm:text-base"
         style={{ color: "var(--ink-soft)" }}
       >
-        Need help with BookSwap? If you have a question about the app, ran into
+        Need help with Alexandria? If you have a question about the app, ran into
         a problem, want to report a swap or a user, or would like your account
         or data removed, contact us by email and we&apos;ll help you directly.
       </motion.p>
@@ -109,7 +109,7 @@ export default function Support() {
         >
           <li>What you were trying to do and what happened instead</li>
           <li>Your device and iOS version (for example, iPhone 14, iOS 18)</li>
-          <li>The BookSwap app version, if you know it</li>
+          <li>The Alexandria app version, if you know it</li>
           <li>A screenshot, if the problem is something you can see</li>
         </ul>
       </motion.div>

@@ -69,7 +69,7 @@ export default function OpengraphImage() {
             color: "#1B1720",
           }}
         >
-          BookSwap
+          Alexandria
         </div>
 
         <div

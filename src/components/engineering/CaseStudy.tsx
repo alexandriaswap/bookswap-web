@@ -20,7 +20,7 @@ const sections: Section[] = [
   {
     title: "Where it started",
     paragraphs: [
-      "Reading leaves you with shelves of finished books you will probably never open again. Meanwhile, the next reader who would love them has no easy way to find them. BookSwap started from that small mismatch — and from a simple conviction that a good book is too good to sit idle.",
+      "Reading leaves you with shelves of finished books you will probably never open again. Meanwhile, the next reader who would love them has no easy way to find them. Alexandria started from that small mismatch — and from a simple conviction that a good book is too good to sit idle.",
       "Two ideas sat underneath it. The first was sustainability: a finished book is not clutter, it is a story waiting for its next owner, and swapping keeps it moving instead of gathering dust or ending up as waste. The second was community — readers already love talking about what they read, and a swap is a reason to meet someone nearby who shares the habit.",
       "The premise was deliberately small. Let people list the books they have finished, discover books other readers have close by, and trade them, with a little chat to arrange the handoff. A phone-first app for readers, shaped by the way readers actually behave.",
     ],
@@ -80,7 +80,7 @@ const sections: Section[] = [
   {
     title: "What it added up to",
     paragraphs: [
-      "BookSwap grew from a simple belief — that books are worth passing on, and readers are worth connecting — into a working product spanning a mobile app, a custom backend, and a data pipeline, shipped to both major app stores.",
+      "Alexandria grew from a simple belief — that books are worth passing on, and readers are worth connecting — into a working product spanning a mobile app, a custom backend, and a data pipeline, shipped to both major app stores.",
       "The technical wins matter, but the point was always the loop: a finished book on one shelf finding its way to a reader who wants it, with a conversation in between. That is the part worth building.",
     ],
   },
@@ -109,7 +109,7 @@ export default function CaseStudy() {
           variants={fadeUp}
           className="font-display mt-4 text-4xl sm:text-5xl font-medium leading-tight text-[var(--ink)]"
         >
-          Building BookSwap
+          Building Alexandria
         </motion.h1>
 
         <motion.p

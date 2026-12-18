@@ -108,7 +108,7 @@ export default function Navbar() {
 
             <Image
               src="/bookswap-wordmark.png"
-              alt="BookSwap"
+              alt="Alexandria"
               width={1015}
               height={223}
               priority

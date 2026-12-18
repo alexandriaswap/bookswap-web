@@ -4,7 +4,7 @@ import DeleteAccount from "@/components/marketing/sections/DeleteAccount/DeleteA
 export const metadata = {
   title: "Delete your account",
   description:
-    "How to delete your BookSwap account, in the app or by request, and what happens to your data.",
+    "How to delete your Alexandria account, in the app or by request, and what happens to your data.",
 };
 
 export default function DeleteAccountPage() {

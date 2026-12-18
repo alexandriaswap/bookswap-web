@@ -27,13 +27,13 @@ const languageAlternates = {
 export function homeMetadata(locale: Locale): Metadata {
   const { title, description } = dictionaries[locale].meta;
   return {
-    // `absolute` skips the "%s · BookSwap" template from the root layout.
+    // `absolute` skips the "%s · Alexandria" template from the root layout.
     title: { absolute: title },
     description,
     alternates: { canonical: HOME_PATH[locale], languages: languageAlternates },
     openGraph: {
       type: "website",
-      siteName: "BookSwap",
+      siteName: "Alexandria",
       title,
       description,
       url: HOME_PATH[locale],

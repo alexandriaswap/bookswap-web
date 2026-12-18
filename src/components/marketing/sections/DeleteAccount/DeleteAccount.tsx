@@ -27,7 +27,7 @@ const retained = [
 
 const subject = encodeURIComponent("Account deletion request");
 const body = encodeURIComponent(
-  "Please delete my BookSwap account.\n\nRegistered phone number (if I signed up with my phone number): +",
+  "Please delete my Alexandria account.\n\nRegistered phone number (if I signed up with my phone number): +",
 );
 const mailto = `mailto:${siteConfig.supportEmail}?subject=${subject}&body=${body}`;
 
@@ -56,11 +56,11 @@ export default function DeleteAccount() {
         variants={fadeUp}
         className="font-display mt-4 text-3xl sm:text-4xl font-medium text-[var(--ink)]"
       >
-        Delete your BookSwap account
+        Delete your Alexandria account
       </motion.h1>
 
       <motion.p variants={fadeUp} className={`mt-8 ${paragraph}`} style={muted}>
-        You can delete your account and the personal data BookSwap holds about
+        You can delete your account and the personal data Alexandria holds about
         you at any time. There are two ways to do it.
       </motion.p>
 
@@ -70,7 +70,7 @@ export default function DeleteAccount() {
             1. In the app (immediate)
           </h2>
           <p className={`mt-3 ${paragraph}`} style={muted}>
-            Open BookSwap, go to the <strong>Profile</strong> tab, choose{" "}
+            Open Alexandria, go to the <strong>Profile</strong> tab, choose{" "}
             <strong>Delete Account</strong> and confirm. Your account is
             deleted straight away. This cannot be undone.
           </p>

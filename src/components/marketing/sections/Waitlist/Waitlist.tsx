@@ -34,7 +34,7 @@ export default function Waitlist() {
         className="mt-3 text-sm max-w-sm"
         style={{ color: "var(--ink-soft)" }}
       >
-        BookSwap is getting ready to launch on the App Store. Join the waitlist and we'll let you know when it's available.
+        Alexandria is getting ready to launch on the App Store. Join the waitlist and we'll let you know when it's available.
       </motion.p>
 
       <motion.div variants={fadeUp} className="mt-1 w-full rounded-3xl p-6">

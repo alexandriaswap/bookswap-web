@@ -24,7 +24,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "These Terms of Service (\"Terms\") are an agreement between you and BookSwap (\"BookSwap,\" \"we,\" \"our,\" or \"us\"). They apply to the BookSwap mobile application, our website, and related services (collectively, the \"Services\").",
+        text: "These Terms of Service (\"Terms\") are an agreement between you and Alexandria (\"Alexandria,\" \"we,\" \"our,\" or \"us\"). They apply to the Alexandria mobile application, our website, and related services (collectively, the \"Services\").",
       },
       {
         type: "text",
@@ -33,11 +33,11 @@ const sections: Section[] = [
     ],
   },
   {
-    title: "2. Who Can Use BookSwap",
+    title: "2. Who Can Use Alexandria",
     blocks: [
       {
         type: "text",
-        text: "You must be at least 13 years old to use BookSwap. Where local law requires a higher minimum age or parental consent for users under a specified age, you must meet that requirement. If you are under the age of majority where you live, you may only use the Services with the involvement of a parent or legal guardian, especially before meeting anyone in person.",
+        text: "You must be at least 13 years old to use Alexandria. Where local law requires a higher minimum age or parental consent for users under a specified age, you must meet that requirement. If you are under the age of majority where you live, you may only use the Services with the involvement of a parent or legal guardian, especially before meeting anyone in person.",
       },
       {
         type: "text",
@@ -50,7 +50,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "You sign in to BookSwap with your phone number. You agree to provide accurate information, to keep your phone number and device secure, and to tell us promptly if you believe someone else has accessed your account.",
+        text: "You sign in to Alexandria with your phone number. You agree to provide accurate information, to keep your phone number and device secure, and to tell us promptly if you believe someone else has accessed your account.",
       },
       {
         type: "text",
@@ -63,15 +63,15 @@ const sections: Section[] = [
     ],
   },
   {
-    title: "4. How BookSwap Works",
+    title: "4. How Alexandria Works",
     blocks: [
       {
         type: "text",
-        text: "BookSwap is a platform that helps readers list the physical books they own, discover books owned by others, and arrange one-for-one book swaps. BookSwap is free to use.",
+        text: "Alexandria is a platform that helps readers list the physical books they own, discover books owned by others, and arrange one-for-one book swaps. Alexandria is free to use.",
       },
       {
         type: "text",
-        text: "BookSwap is not a party to any swap. Swaps are agreements made directly between users. We do not own, inspect, store, ship, or guarantee any book, and we do not verify the identity, condition, authenticity, or ownership of books or users. You decide whether to make, accept, or cancel an offer, and whether and where to meet.",
+        text: "Alexandria is not a party to any swap. Swaps are agreements made directly between users. We do not own, inspect, store, ship, or guarantee any book, and we do not verify the identity, condition, authenticity, or ownership of books or users. You decide whether to make, accept, or cancel an offer, and whether and where to meet.",
       },
       {
         type: "text",
@@ -111,7 +111,7 @@ const sections: Section[] = [
       },
       {
         type: "text",
-        text: "You give BookSwap a worldwide, non-exclusive, royalty-free licence to host, store, reproduce, and display Your Content only as needed to operate, provide, and improve the Services - for example, to show your listings and profile to other users. This licence ends when Your Content is deleted from the Services, except where it has been shared with other users (such as messages in their conversations) or where we must retain it by law.",
+        text: "You give Alexandria a worldwide, non-exclusive, royalty-free licence to host, store, reproduce, and display Your Content only as needed to operate, provide, and improve the Services - for example, to show your listings and profile to other users. This licence ends when Your Content is deleted from the Services, except where it has been shared with other users (such as messages in their conversations) or where we must retain it by law.",
       },
       {
         type: "text",
@@ -124,7 +124,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "BookSwap has zero tolerance for objectionable content and abusive users. When using the Services, you must not:",
+        text: "Alexandria has zero tolerance for objectionable content and abusive users. When using the Services, you must not:",
       },
       {
         type: "list",
@@ -132,11 +132,11 @@ const sections: Section[] = [
           "Harass, threaten, bully, stalk, or intimidate anyone",
           "Post content that is hateful, discriminatory, violent, sexually explicit, or otherwise objectionable",
           "Offer anything other than a physical book you own and are entitled to give away, or offer items that are illegal, stolen, counterfeit, or pirated",
-          "Ask for or offer money, or use BookSwap to sell or advertise goods or services",
+          "Ask for or offer money, or use Alexandria to sell or advertise goods or services",
           "Send spam, scams, or misleading offers, or misrepresent a book's condition",
           "Impersonate any person, or create fake or multiple accounts",
           "Share another person's personal information without their permission",
-          "Use BookSwap to arrange anything other than book swaps",
+          "Use Alexandria to arrange anything other than book swaps",
           "Interfere with or disrupt the Services, scrape data, reverse engineer the app, or bypass any security or access controls",
           "Use the Services in violation of any applicable law",
         ],
@@ -174,11 +174,11 @@ const sections: Section[] = [
     ],
   },
   {
-    title: "10. BookSwap's Content and Brand",
+    title: "10. Alexandria's Content and Brand",
     blocks: [
       {
         type: "text",
-        text: "The Services, including the app, website, design, logos, and the BookSwap name, are owned by BookSwap and protected by intellectual property laws. We give you a personal, limited, non-exclusive, non-transferable, revocable licence to use the app on your own device for its intended purpose. You may not copy, modify, distribute, or create derivative works from the Services except as these Terms allow.",
+        text: "The Services, including the app, website, design, logos, and the Alexandria name, are owned by Alexandria and protected by intellectual property laws. We give you a personal, limited, non-exclusive, non-transferable, revocable licence to use the app on your own device for its intended purpose. You may not copy, modify, distribute, or create derivative works from the Services except as these Terms allow.",
       },
       {
         type: "text",
@@ -191,7 +191,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "If you download BookSwap from the Apple App Store or Google Play, you also agree to that store's terms. These Terms are between you and BookSwap only, not Apple or Google. Apple and Google are not responsible for the app or its content, have no obligation to provide maintenance or support for it, and are not responsible for any claims relating to it. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you.",
+        text: "If you download Alexandria from the Apple App Store or Google Play, you also agree to that store's terms. These Terms are between you and Alexandria only, not Apple or Google. Apple and Google are not responsible for the app or its content, have no obligation to provide maintenance or support for it, and are not responsible for any claims relating to it. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you.",
       },
       {
         type: "text",
@@ -217,7 +217,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "To the fullest extent permitted by law, BookSwap will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, books, or other property, arising from or related to your use of the Services or your interactions with other users.",
+        text: "To the fullest extent permitted by law, Alexandria will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, books, or other property, arising from or related to your use of the Services or your interactions with other users.",
       },
       {
         type: "text",
@@ -283,7 +283,7 @@ export default function Terms() {
         className="mt-8 text-sm sm:text-base"
         style={{ color: "var(--ink-soft)" }}
       >
-        Welcome to BookSwap. These Terms explain the rules for using BookSwap
+        Welcome to Alexandria. These Terms explain the rules for using Alexandria
         to share and swap books with other readers. Please read them together
         with our{" "}
         <Link
