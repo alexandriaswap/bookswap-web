@@ -116,6 +116,32 @@ const sections: Section[] = [
           "Crash logs and diagnostic data, which may be linked to your account to help us troubleshoot issues",
         ],
       },
+      { type: "subtitle", text: "App Activity" },
+      {
+        type: "text",
+        text: "To understand how the Services are used and to improve them, we record certain actions you take in the app, linked to your account:",
+      },
+      {
+        type: "list",
+        items: [
+          "Opening the app, the screens you view, and opening a notification",
+          "The steps of signing in and setting up your profile",
+          "Book searches and barcode scans, including the search text or ISBN and whether a result was found",
+          "Books you view, and books you add to or remove from your library or wishlist",
+          "Reaching a usage limit",
+          "Sending a message (only that a message was sent, never its content)",
+          "Viewing another user's profile",
+        ],
+      },
+      {
+        type: "text",
+        text: "Each record includes its time, your platform and app version, and a random identifier the app creates on your device. This identifier is not your device's hardware or advertising identifier; it lets us connect the steps before and after you create an account. Before you sign in, only app opens and sign-in attempts are recorded. We also store dates such as when you last opened the app, when a book was added to your library or wishlist, and when a swap reached each stage.",
+      },
+      { type: "subtitle", text: "Help & Feedback" },
+      {
+        type: "text",
+        text: "If you contact us through Help & Feedback in the app, we store your message with your account. You can also leave an email address so we can reply; we use it only to answer your message.",
+      },
     ],
   },
   {
@@ -173,6 +199,8 @@ const sections: Section[] = [
           "Process swap offers",
           "Deliver real-time chat",
           "Send important notifications",
+          "Answer your questions and feedback",
+          "Understand how the Services are used, find books people look for but can't find, and improve features",
           "Detect fraud, abuse, and security incidents",
           "Review reports and enforce our Terms of Service and community guidelines",
           "Improve the performance, reliability, and security of our Services",
@@ -183,6 +211,11 @@ const sections: Section[] = [
       {
         type: "text",
         text: "When a user reports another user, the BookSwap team reviews the report. To do so we may look at the reported conversation and at the reported user's profile and book listings. We review conversations only when they are reported, and access is limited to the people handling the report. If we find a violation, we may remove content or disable the account.",
+      },
+      { type: "subtitle", text: "App Activity" },
+      {
+        type: "text",
+        text: "App activity is stored on our own servers and used only by the Alexandria team to improve the Services. It is not used for advertising, not combined with data from other companies, and not shared with or sold to anyone.",
       },
       { type: "text", text: "We do not sell your personal information." },
     ],
@@ -273,6 +306,14 @@ const sections: Section[] = [
         type: "text",
         text: "To keep usage limits from being reset by deleting and re-creating an account, when your account is deleted we keep a one-way, keyed fingerprint of your phone number (or of your Google or Apple account identifier), together with counts of your recent actions, for at most 31 days. The fingerprint cannot be turned back into your phone number or account identifier.",
       },
+      {
+        type: "text",
+        text: "App activity is kept for up to 14 months, and records of screens viewed for up to 90 days; older records are deleted automatically. When your account is deleted, your app activity is anonymized: it is no longer linked to you or your device identifier and is only counted in totals.",
+      },
+      {
+        type: "text",
+        text: "When your account is deleted, the reply email you left with feedback is deleted. The message itself may be kept so we can still act on it.",
+      },
     ],
   },
   {
@@ -330,7 +371,7 @@ const sections: Section[] = [
       },
       {
         type: "text",
-        text: "Deleting your account removes your profile photo, phone number or Google/Apple account identifier and email, swap location and other profile details, clears your library and wishlist, cancels any pending swap offers, and removes your personal information from everything other users can see, as described in Section 7. Messages you sent remain in the other participant's conversation, shown as coming from a deleted user with no name or photo. This action cannot be undone.",
+        text: "Deleting your account removes your profile photo, phone number or Google/Apple account identifier and email, swap location and other profile details, clears your library and wishlist, cancels any pending swap offers, anonymizes your app activity, and removes your personal information from everything other users can see, as described in Section 7. Messages you sent remain in the other participant's conversation, shown as coming from a deleted user with no name or photo. This action cannot be undone.",
       },
       {
         type: "text",
@@ -360,7 +401,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "BookSwap may introduce additional services such as analytics or other operational tools to improve the application.",
+        text: "BookSwap may introduce additional services or operational tools to improve the application.",
       },
       {
         type: "text",
