@@ -5,7 +5,7 @@ import { fadeUp, staggerContainer, viewport } from "@/lib/motion";
 import PhoneFrame from "@/components/ui/PhoneFrame";
 import { useLocale } from "@/i18n/LocaleContext";
 
-type FeatureId = "scan" | "search" | "library" | "chat";
+type FeatureId = "discover" | "search" | "library" | "chat";
 
 interface Feature {
   id: FeatureId;
@@ -14,16 +14,18 @@ interface Feature {
   secondarySrc?: string;
 }
 
-// Images only; titles, descriptions and alt texts come from the dictionary.
+// Image names only; each locale has its own set under /screenshots/<locale>/.
+// Titles, descriptions and alt texts come from the dictionary.
 const features: Feature[] = [
-  { id: "scan", src: "/screenshots/barcode-scan.png" },
-  { id: "search", src: "/screenshots/search-owners.png" },
-  { id: "library", src: "/screenshots/library.png" },
-  { id: "chat", primarySrc: "/screenshots/offer-details.png", secondarySrc: "/screenshots/chat.png" },
+  { id: "discover", src: "discover.webp" },
+  { id: "search", src: "book.webp" },
+  { id: "library", src: "library.webp" },
+  { id: "chat", primarySrc: "offers.webp", secondarySrc: "chat.webp" },
 ];
 
 export default function Showcase() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
+  const shot = (name: string) => `/screenshots/${locale}/${name}`;
   return (
     <motion.section
       id="showcase"
@@ -114,7 +116,7 @@ export default function Showcase() {
                     "
                   >
                     <PhoneFrame
-                      src={feature.primarySrc}
+                      src={shot(feature.primarySrc)}
                       alt={copy.alt}
                       priority={idx === 0}
                     />
@@ -134,7 +136,7 @@ export default function Showcase() {
                     "
                   >
                     <PhoneFrame
-                      src={feature.secondarySrc}
+                      src={shot(feature.secondarySrc)}
                       alt={copy.alt}
                     />
                   </div>
@@ -152,7 +154,7 @@ export default function Showcase() {
                   "
                 >
                   <PhoneFrame
-                    src={feature.src!}
+                    src={shot(feature.src!)}
                     alt={copy.alt}
                     priority={idx === 0}
                   />

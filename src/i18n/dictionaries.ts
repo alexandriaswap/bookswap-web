@@ -51,15 +51,15 @@ const en = {
     title: "See Alexandria in action",
     subtitle: "From discovering a book to chatting with your swap partner.",
     features: {
-      scan: {
-        title: "Instant Barcode Scan",
-        description: "Scan any book's barcode to add it to your shelf in seconds no manual entry needed.",
-        alt: "Barcode scanning screen showing instant book detail recognition",
+      discover: {
+        title: "Discover Books Nearby",
+        description: "See which books readers around you are ready to swap, and what the community wants most.",
+        alt: "Home screen showing books available nearby and the most wanted books",
       },
       search: {
         title: "Find Books to Swap",
         description: "Explore books, see how many readers own the ones you want, and send a swap request.",
-        alt: "Search results screen displaying available book owners nearby",
+        alt: "Book page listing nearby readers who own the book",
       },
       library: {
         title: "Wishlist & Library",
@@ -69,7 +69,7 @@ const en = {
       chat: {
         title: "Chat & Swap Offers",
         description: "Send quick exchange requests and coordinate easy handovers via built-in messaging.",
-        alt: "Dual screen layout showing real-time chat and swap offer modal",
+        alt: "Swap offers screen next to a chat about an accepted swap",
       },
     },
   },
@@ -219,15 +219,15 @@ const tr: Dictionary = {
     title: "Alexandria'yı yakından tanı",
     subtitle: "Bir kitabı keşfetmekten takas ortağınla sohbet etmeye kadar.",
     features: {
-      scan: {
-        title: "Barkodla anında ekle",
-        description: "Kitabın barkodunu tara, saniyeler içinde kitaplığına ekle; hiçbir şey yazmana gerek yok.",
-        alt: "Barkod tarama ekranı, kitap bilgilerini anında tanıyor",
+      discover: {
+        title: "Yakınındaki kitapları keşfet",
+        description: "Çevrendeki okurların takasa açtığı kitapları ve topluluğun en çok aradıklarını gör.",
+        alt: "Yakındaki kitapları ve en çok istenenleri gösteren ana sayfa",
       },
       search: {
         title: "Takaslık kitap bul",
         description: "Kitapları keşfet, istediğin kitaba kaç okurun sahip olduğunu gör ve takas teklifi gönder.",
-        alt: "Arama sonuçları ekranı, yakındaki kitap sahiplerini gösteriyor",
+        alt: "Kitap sayfası, kitaba sahip yakındaki okurları listeliyor",
       },
       library: {
         title: "Kitaplık ve istek listesi",
@@ -237,7 +237,7 @@ const tr: Dictionary = {
       chat: {
         title: "Sohbet ve takas teklifleri",
         description: "Hızlıca takas teklifi gönder, buluşmayı uygulama içi mesajlaşmayla kolayca ayarla.",
-        alt: "Sohbet ve takas teklifi ekranları yan yana",
+        alt: "Takas teklifleri ekranı ve kabul edilmiş bir takasın sohbeti yan yana",
       },
     },
   },
