@@ -50,7 +50,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "text",
-        text: "You sign in to Alexandria with your phone number. You agree to provide accurate information, to keep your phone number and device secure, and to tell us promptly if you believe someone else has accessed your account.",
+        text: "You sign in to Alexandria with your phone number or with your Google or Apple account. You agree to provide accurate information, to keep your phone number, account and device secure, and to tell us promptly if you believe someone else has accessed your account.",
       },
       {
         type: "text",

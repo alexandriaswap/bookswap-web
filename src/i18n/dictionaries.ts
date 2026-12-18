@@ -134,7 +134,7 @@ const en = {
       { q: "Is Alexandria free?", a: "Yes. Browsing books, listing your own, and swapping with other readers is free." },
       {
         q: "How do I get access?",
-        a: "Download Alexandria for free from the App Store or Google Play, sign in with your phone number, and start swapping right away.",
+        a: "Download Alexandria for free from the App Store or Google Play, sign in with your phone number, Google or Apple account, and start swapping right away.",
       },
       {
         q: "Which platforms does it run on?",
@@ -305,7 +305,7 @@ const tr: Dictionary = {
       },
       {
         q: "Nasıl başlarım?",
-        a: "Alexandria'yı App Store'dan ya da Google Play'den ücretsiz indir, telefon numaranla giriş yap ve hemen takasa başla.",
+        a: "Alexandria'yı App Store'dan ya da Google Play'den ücretsiz indir, telefon numaranla ya da Google veya Apple hesabınla giriş yap ve hemen takasa başla.",
       },
       {
         q: "Hangi cihazlarda çalışıyor?",
