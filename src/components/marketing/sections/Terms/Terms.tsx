@@ -5,8 +5,7 @@ import { motion } from "framer-motion";
 import { fadeUp, staggerContainer, viewport } from "@/lib/motion";
 import { siteConfig } from "@/lib/site";
 
-// TODO: set to the day these terms go live, before publishing.
-const effectiveDate = "November 17, 2026";
+const effectiveDate = "December 18, 2026";
 
 type Block =
   | { type: "text"; text: string }
