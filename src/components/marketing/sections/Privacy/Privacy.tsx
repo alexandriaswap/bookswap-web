@@ -29,7 +29,10 @@ const sections: Section[] = [
       {
         type: "list",
         items: [
-          "Phone number",
+          "Phone number, if you sign in with your phone number",
+          "If you sign in with Google or Apple: the account identifier Google or Apple gives us, and the name on that account (used to pre-fill your display name)",
+          "If you sign in with Google or Apple, the email address of that account (if you use Apple's Hide My Email, a relay address). We use it to identify your account, for support and for deletion requests, and we do not send marketing emails without your separate consent.",
+          "How you signed in (phone number, Google or Apple)",
           "Display name or username",
           "Profile photo",
           "Account identifier",
@@ -207,7 +210,9 @@ const sections: Section[] = [
       {
         type: "list",
         items: [
-          "Google Firebase Authentication - phone number sign-in",
+          "Google Firebase Authentication - sign-in with your phone number, Google or Apple account",
+          "Google Sign-In - signing in with your Google account",
+          "Sign in with Apple - signing in with your Apple Account",
           "Google Firebase Firestore - real-time messaging",
           "Google Firebase Crashlytics - crash and diagnostic reporting, which may be linked to your account identifier",
           "Google reCAPTCHA Enterprise - protecting sign-in from automated abuse",
@@ -263,6 +268,10 @@ const sections: Section[] = [
       {
         type: "text",
         text: "Reports, and the conversations they concern, may be kept for as long as needed to handle the report and to protect our users, including after an account is deleted.",
+      },
+      {
+        type: "text",
+        text: "To keep usage limits from being reset by deleting and re-creating an account, when your account is deleted we keep a one-way, keyed fingerprint of your phone number (or of your Google or Apple account identifier), together with counts of your recent actions, for at most 31 days. The fingerprint cannot be turned back into your phone number or account identifier.",
       },
     ],
   },
@@ -321,7 +330,11 @@ const sections: Section[] = [
       },
       {
         type: "text",
-        text: "Deleting your account removes your profile photo, phone number, swap location and other profile details, clears your library and wishlist, cancels any pending swap offers, and removes your personal information from everything other users can see, as described in Section 7. Messages you sent remain in the other participant's conversation, shown as coming from a deleted user with no name or photo. This action cannot be undone.",
+        text: "Deleting your account removes your profile photo, phone number or Google/Apple account identifier and email, swap location and other profile details, clears your library and wishlist, cancels any pending swap offers, and removes your personal information from everything other users can see, as described in Section 7. Messages you sent remain in the other participant's conversation, shown as coming from a deleted user with no name or photo. This action cannot be undone.",
+      },
+      {
+        type: "text",
+        text: "If you signed in with Apple, you are asked to confirm with Apple once more, and BookSwap's access to your Apple Account is revoked.",
       },
       {
         type: "text",
