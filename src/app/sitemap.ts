@@ -6,11 +6,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // deploy, so search engines learn to ignore it; real dates tell them what to
   // re-crawl. Update the date when you change that page.
   const updated = {
-    home: new Date("2026-11-01"),
-    support: new Date("2026-09-08"),
-    privacy: new Date("2026-11-17"),
-    deleteAccount: new Date("2026-09-22"),
-    terms: new Date("2026-11-17"),
+    home: new Date("2026-12-19"),
+    support: new Date("2026-12-18"),
+    privacy: new Date("2026-12-19"),
+    deleteAccount: new Date("2026-12-18"),
+    terms: new Date("2026-12-19"),
   };
   // English and Turkish home pages list each other (hreflang in the sitemap).
   const homeLanguages = { en: siteConfig.url, tr: `${siteConfig.url}/tr` };
