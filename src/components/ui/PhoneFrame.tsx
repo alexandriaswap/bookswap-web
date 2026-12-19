@@ -28,17 +28,7 @@ export default function PhoneFrame({ src, alt, priority }: PhoneFrameProps) {
         `,
       }}
     >
-      {/* iPhone Dynamic Island */}
-      <div className="absolute top-2.5 left-1/2 -translate-x-1/2 z-30 pointer-events-none">
-        <div className="w-[84px] h-[18px] bg-black rounded-full flex items-center justify-between px-2 shadow-sm border border-white/5">
-          {/* Sol Lens */}
-          <span className="w-2.5 h-2.5 rounded-full bg-[#0a0a14] border border-white/10 flex items-center justify-center">
-            <span className="w-1 h-1 rounded-full bg-[#1c1c38]/60" />
-          </span>
-          {/* Sağ Sensör/Kamera */}
-          <span className="w-2 h-2 rounded-full bg-[#0d0d18] border border-white/5" />
-        </div>
-      </div>
+      {/* No drawn Dynamic Island: the screenshots are simulator captures that already include it. */}
 
       {/* Ekran (Screen Canvas) */}
       <div className="relative w-full aspect-[9/19.5] rounded-[1.8rem] overflow-hidden bg-black">
